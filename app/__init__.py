@@ -1,0 +1,1 @@
+"""GrowthScope Streamlit application package."""
